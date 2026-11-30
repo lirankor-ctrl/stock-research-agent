@@ -1,13 +1,13 @@
 {
   "market": "US",
-  "generatedAt": "2026-11-27T13:58:50.424Z",
+  "generatedAt": "2026-11-30T13:58:54.427Z",
   "closedCount": 0,
   "winRate": null,
   "accuracy": null,
   "avgReturnPct": null,
   "medianReturnPct": null,
   "openCount": 9,
-  "avgOpenReturnPct": -11.88,
+  "avgOpenReturnPct": -9.45,
   "brierScore": null,
   "calibrationError": null,
   "calibration": [
@@ -48,10 +48,10 @@
       "gap": 0
     }
   ],
-  "runDataQuality": 76,
+  "runDataQuality": 78,
   "freshness": "degraded",
   "recommendationsThisRun": 3,
   "reportQualityScore": 100,
   "actionabilityScore": 100,
-  "avgConfidence": 0.56
+  "avgConfidence": 0.583
 }
