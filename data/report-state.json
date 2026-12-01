@@ -1,12 +1,12 @@
 {
-  "lastSentUsTradingDate": "2026-11-30",
-  "lastSentAtIso": "2026-11-30T14:00:00.287Z",
-  "lastSentMessageId": "<de8dcd27-a90c-6be1-1688-876b1744a51a@gmail.com>",
-  "lastSentRunId": "46433810900",
+  "lastSentUsTradingDate": "2026-12-01",
+  "lastSentAtIso": "2026-12-01T13:59:03.051Z",
+  "lastSentMessageId": "<f9c57495-baf6-a1ae-ee17-0a1149ed04fe@gmail.com>",
+  "lastSentRunId": "46662051895",
   "lastSentEvent": "workflow_dispatch",
   "lastBollingerPick": {
-    "ticker": "HPQ",
-    "tradingDate": "2026-11-27",
+    "ticker": "DIS",
+    "tradingDate": "2026-12-01",
     "setupType": "breakout",
     "status": "confirmed"
   }
