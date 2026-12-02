@@ -1,128 +1,5 @@
 [
   {
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "earningsDate": "2026-09-02",
-    "expectedTiming": "post-market",
-    "expectedEps": 2.83,
-    "firstSeenAt": "2026-08-30T13:54:21.493Z",
-    "lastSeenAt": "2026-09-17T12:59:17.930Z",
-    "status": "reported",
-    "result": {
-      "status": "available",
-      "reportedDate": "2026-09-02",
-      "reportedTiming": "post-market",
-      "actualEps": 3.32,
-      "expectedEpsAtReport": 3.3013,
-      "epsSurprisePct": 0.6,
-      "actualRevenue": 29591000000,
-      "expectedRevenueAtReport": 29949335931,
-      "revenueSurprisePct": -1.2,
-      "reaction": {
-        "baselineDate": "2026-09-02",
-        "baselinePrice": 367.239990234375,
-        "newDate": "2026-09-03",
-        "newPrice": 357.1600036621094,
-        "reactionPercent": -2.7,
-        "basis": "post-market"
-      },
-      "interpretation": "Mixed earnings result; market reaction provides the stronger signal.",
-      "checkedAt": "2026-09-17T12:59:17.930Z"
-    }
-  },
-  {
-    "ticker": "SNOW",
-    "name": "Snowflake Inc.",
-    "earningsDate": "2026-09-02",
-    "expectedTiming": "post-market",
-    "firstSeenAt": "2026-08-30T13:54:21.493Z",
-    "lastSeenAt": "2026-09-17T12:59:17.930Z",
-    "status": "reported",
-    "result": {
-      "status": "available",
-      "reportedDate": "2026-09-02",
-      "reportedTiming": "post-market",
-      "actualEps": 0.62,
-      "expectedEpsAtReport": 0.4552,
-      "epsSurprisePct": 36.2,
-      "actualRevenue": 1546793000,
-      "expectedRevenueAtReport": 1512146205,
-      "revenueSurprisePct": 2.3,
-      "reaction": {
-        "baselineDate": "2026-09-02",
-        "baselinePrice": 305.8399963378906,
-        "newDate": "2026-09-03",
-        "newPrice": 356.4700012207031,
-        "reactionPercent": 16.6,
-        "basis": "post-market"
-      },
-      "interpretation": "Strong report with positive market confirmation.",
-      "checkedAt": "2026-09-17T12:59:17.930Z"
-    }
-  },
-  {
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "earningsDate": "2026-09-02",
-    "expectedTiming": "post-market",
-    "expectedEps": 0.82,
-    "firstSeenAt": "2026-08-30T13:54:21.493Z",
-    "lastSeenAt": "2026-09-17T12:59:17.930Z",
-    "status": "reported",
-    "result": {
-      "status": "available",
-      "reportedDate": "2026-09-02",
-      "reportedTiming": "post-market",
-      "actualEps": 1.11,
-      "expectedEpsAtReport": 0.9406,
-      "epsSurprisePct": 18,
-      "actualRevenue": 12213000000,
-      "expectedRevenueAtReport": 12031198911,
-      "revenueSurprisePct": 1.5,
-      "reaction": {
-        "baselineDate": "2026-09-02",
-        "baselinePrice": 51.83000183105469,
-        "newDate": "2026-09-03",
-        "newPrice": 54.439998626708984,
-        "reactionPercent": 5,
-        "basis": "post-market"
-      },
-      "interpretation": "Strong report with positive market confirmation.",
-      "checkedAt": "2026-09-17T12:59:17.930Z"
-    }
-  },
-  {
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "earningsDate": "2026-09-02",
-    "expectedTiming": "post-market",
-    "expectedEps": 1.72,
-    "firstSeenAt": "2026-08-30T13:54:21.493Z",
-    "lastSeenAt": "2026-09-17T12:59:17.930Z",
-    "status": "reported",
-    "result": {
-      "status": "available",
-      "reportedDate": "2026-09-02",
-      "reportedTiming": "post-market",
-      "actualEps": 2.58,
-      "expectedEpsAtReport": 2.163,
-      "epsSurprisePct": 19.3,
-      "actualRevenue": 2025000000,
-      "expectedRevenueAtReport": 1875464881,
-      "revenueSurprisePct": 8,
-      "reaction": {
-        "baselineDate": "2026-09-02",
-        "baselinePrice": 180.77000427246094,
-        "newDate": "2026-09-03",
-        "newPrice": 185.3800048828125,
-        "reactionPercent": 2.6,
-        "basis": "post-market"
-      },
-      "interpretation": "Strong report with positive market confirmation.",
-      "checkedAt": "2026-09-17T12:59:17.930Z"
-    }
-  },
-  {
     "ticker": "CIEN",
     "name": "Ciena Corporation",
     "earningsDate": "2026-09-03",
@@ -2535,7 +2412,7 @@
     "expectedTiming": "unknown",
     "expectedEps": 5.91,
     "firstSeenAt": "2026-10-30T13:58:55.796Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "reportedAwaitingReaction",
     "result": {
       "status": "available",
@@ -2806,7 +2683,7 @@
     "earningsDate": "2026-11-06",
     "expectedTiming": "unknown",
     "firstSeenAt": "2026-11-04T13:58:46.356Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "reportedAwaitingReaction",
     "result": {
       "status": "available",
@@ -3202,7 +3079,7 @@
     "expectedTiming": "unknown",
     "expectedEps": 0.21,
     "firstSeenAt": "2026-11-06T13:58:39.509Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "reportedAwaitingReaction",
     "result": {
       "status": "available",
@@ -3287,7 +3164,7 @@
     "earningsDate": "2026-11-10",
     "expectedTiming": "post-market",
     "firstSeenAt": "2026-11-09T13:58:53.740Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "reportedAwaitingReaction",
     "result": {
       "status": "available",
@@ -3900,7 +3777,7 @@
     "expectedTiming": "unknown",
     "expectedEps": 1.07,
     "firstSeenAt": "2026-11-20T13:58:53.293Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   },
   {
@@ -3940,7 +3817,7 @@
     "earningsDate": "2026-11-24",
     "expectedTiming": "unknown",
     "firstSeenAt": "2026-11-20T13:58:53.293Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   },
   {
@@ -3981,7 +3858,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 0,
     "firstSeenAt": "2026-11-24T13:58:33.559Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   },
   {
@@ -4053,8 +3930,22 @@
     "expectedTiming": "post-market",
     "expectedEps": 0.79,
     "firstSeenAt": "2026-11-24T13:58:33.559Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
-    "status": "awaiting"
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "reportedAwaitingReaction",
+    "result": {
+      "status": "available",
+      "reportedDate": "2026-12-01",
+      "reportedTiming": "post-market",
+      "actualEps": 1.11,
+      "expectedEpsAtReport": 1.1133,
+      "epsSurprisePct": -0.3,
+      "actualRevenue": 3155200000,
+      "expectedRevenueAtReport": 3220033175,
+      "revenueSurprisePct": -2,
+      "reaction": null,
+      "interpretation": "Mixed earnings result; stock reaction not yet available.",
+      "checkedAt": "2026-12-02T13:58:54.548Z"
+    }
   },
   {
     "ticker": "BHP",
@@ -4062,7 +3953,7 @@
     "earningsDate": "2026-12-01",
     "expectedTiming": "unknown",
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   },
   {
@@ -4072,8 +3963,22 @@
     "expectedTiming": "post-market",
     "expectedEps": 0.43,
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
-    "status": "awaiting"
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "reportedAwaitingReaction",
+    "result": {
+      "status": "available",
+      "reportedDate": "2026-12-01",
+      "reportedTiming": "post-market",
+      "actualEps": 1.04,
+      "expectedEpsAtReport": 0.9528,
+      "epsSurprisePct": 9.2,
+      "actualRevenue": 834000000,
+      "expectedRevenueAtReport": 832257300,
+      "revenueSurprisePct": 0.2,
+      "reaction": null,
+      "interpretation": "Mixed earnings result; stock reaction not yet available.",
+      "checkedAt": "2026-12-02T13:58:54.548Z"
+    }
   },
   {
     "ticker": "NTAP",
@@ -4082,8 +3987,22 @@
     "expectedTiming": "post-market",
     "expectedEps": 2.14,
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
-    "status": "awaiting"
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "reportedAwaitingReaction",
+    "result": {
+      "status": "available",
+      "reportedDate": "2026-12-01",
+      "reportedTiming": "post-market",
+      "actualEps": 2.84,
+      "expectedEpsAtReport": 2.6603,
+      "epsSurprisePct": 6.8,
+      "actualRevenue": 2300000000,
+      "expectedRevenueAtReport": 2150060835,
+      "revenueSurprisePct": 7,
+      "reaction": null,
+      "interpretation": "Results beat estimates; stock reaction not yet available.",
+      "checkedAt": "2026-12-02T13:58:54.548Z"
+    }
   },
   {
     "ticker": "CPRT",
@@ -4092,8 +4011,8 @@
     "expectedTiming": "pre-market",
     "expectedEps": 0.4,
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
-    "status": "reportedAwaitingReaction",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "reported",
     "result": {
       "status": "available",
       "reportedDate": "2026-12-01",
@@ -4104,9 +4023,16 @@
       "actualRevenue": 1210940000,
       "expectedRevenueAtReport": 1215628860,
       "revenueSurprisePct": -0.4,
-      "reaction": null,
-      "interpretation": "Mixed earnings result; stock reaction not yet available.",
-      "checkedAt": "2026-12-01T13:58:34.953Z"
+      "reaction": {
+        "baselineDate": "2026-11-30",
+        "baselinePrice": 31.950000762939453,
+        "newDate": "2026-12-01",
+        "newPrice": 30.229999542236328,
+        "reactionPercent": -5.4,
+        "basis": "pre-market"
+      },
+      "interpretation": "Mixed earnings result; market reaction provides the stronger signal.",
+      "checkedAt": "2026-12-02T13:58:54.548Z"
     }
   },
   {
@@ -4116,7 +4042,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 1.07,
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   },
   {
@@ -4126,7 +4052,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 2.41,
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   },
   {
@@ -4136,8 +4062,22 @@
     "expectedTiming": "pre-market",
     "expectedEps": 2.66,
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
-    "status": "awaiting"
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "reportedAwaitingReaction",
+    "result": {
+      "status": "available",
+      "reportedDate": "2026-12-02",
+      "reportedTiming": "pre-market",
+      "actualEps": 3.8079539999999996,
+      "expectedEpsAtReport": 3.7732,
+      "epsSurprisePct": 0.9,
+      "actualRevenue": 9848966388,
+      "expectedRevenueAtReport": 9955357788,
+      "revenueSurprisePct": -1.1,
+      "reaction": null,
+      "interpretation": "Mixed earnings result; stock reaction not yet available.",
+      "checkedAt": "2026-12-02T13:58:54.548Z"
+    }
   },
   {
     "ticker": "BNS",
@@ -4146,8 +4086,22 @@
     "expectedTiming": "pre-market",
     "expectedEps": 1.54,
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
-    "status": "awaiting"
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "reportedAwaitingReaction",
+    "result": {
+      "status": "available",
+      "reportedDate": "2026-12-02",
+      "reportedTiming": "pre-market",
+      "actualEps": 2.196348,
+      "expectedEpsAtReport": 2.1817,
+      "epsSurprisePct": 0.7,
+      "actualRevenue": 10360259088,
+      "expectedRevenueAtReport": 10451885898,
+      "revenueSurprisePct": -0.9,
+      "reaction": null,
+      "interpretation": "Mixed earnings result; stock reaction not yet available.",
+      "checkedAt": "2026-12-02T13:58:54.548Z"
+    }
   },
   {
     "ticker": "RY",
@@ -4156,7 +4110,7 @@
     "expectedTiming": "pre-market",
     "expectedEps": 2.94,
     "firstSeenAt": "2026-11-26T13:58:37.080Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   },
   {
@@ -4166,7 +4120,7 @@
     "expectedTiming": "pre-market",
     "expectedEps": 1.76,
     "firstSeenAt": "2026-11-26T13:58:37.080Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   },
   {
@@ -4176,7 +4130,47 @@
     "expectedTiming": "post-market",
     "expectedEps": 3.09,
     "firstSeenAt": "2026-12-01T13:58:34.953Z",
-    "lastSeenAt": "2026-12-01T13:58:34.953Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "awaiting"
+  },
+  {
+    "ticker": "CM",
+    "name": "Canadian Imperial Bank of Commerce",
+    "earningsDate": "2026-12-03",
+    "expectedTiming": "pre-market",
+    "expectedEps": 1.73,
+    "firstSeenAt": "2026-12-02T13:58:54.548Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "awaiting"
+  },
+  {
+    "ticker": "VEEV",
+    "name": "Veeva Systems Inc.",
+    "earningsDate": "2026-12-03",
+    "expectedTiming": "post-market",
+    "expectedEps": 1.68,
+    "firstSeenAt": "2026-12-02T13:58:54.548Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "awaiting"
+  },
+  {
+    "ticker": "AVGO",
+    "name": "Broadcom Inc.",
+    "earningsDate": "2026-12-09",
+    "expectedTiming": "post-market",
+    "expectedEps": 3.45,
+    "firstSeenAt": "2026-12-02T13:58:54.548Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
+    "status": "awaiting"
+  },
+  {
+    "ticker": "ADBE",
+    "name": "Adobe Inc.",
+    "earningsDate": "2026-12-09",
+    "expectedTiming": "post-market",
+    "expectedEps": 5.11,
+    "firstSeenAt": "2026-12-02T13:58:54.548Z",
+    "lastSeenAt": "2026-12-02T13:58:54.548Z",
     "status": "awaiting"
   }
 ]
