@@ -1,12 +1,12 @@
 {
-  "lastSentUsTradingDate": "2026-12-03",
-  "lastSentAtIso": "2026-12-03T13:59:44.745Z",
-  "lastSentMessageId": "<9f855a0c-52c8-b0d1-a24e-29702ded1815@gmail.com>",
-  "lastSentRunId": "47121358794",
+  "lastSentUsTradingDate": "2026-12-04",
+  "lastSentAtIso": "2026-12-04T13:58:56.083Z",
+  "lastSentMessageId": "<c1da1004-555f-2652-7dab-52eec30b9dd2@gmail.com>",
+  "lastSentRunId": "47348991163",
   "lastSentEvent": "workflow_dispatch",
   "lastBollingerPick": {
-    "ticker": "DIS",
-    "tradingDate": "2026-12-01",
+    "ticker": "NET",
+    "tradingDate": "2026-12-04",
     "setupType": "breakout",
     "status": "confirmed"
   }
