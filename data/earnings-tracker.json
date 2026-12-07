@@ -2367,7 +2367,7 @@
     "expectedTiming": "unknown",
     "expectedEps": 5.91,
     "firstSeenAt": "2026-10-30T13:58:55.796Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "reportedAwaitingReaction",
     "result": {
       "status": "available",
@@ -2638,7 +2638,7 @@
     "earningsDate": "2026-11-06",
     "expectedTiming": "unknown",
     "firstSeenAt": "2026-11-04T13:58:46.356Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "reportedAwaitingReaction",
     "result": {
       "status": "available",
@@ -3034,7 +3034,7 @@
     "expectedTiming": "unknown",
     "expectedEps": 0.21,
     "firstSeenAt": "2026-11-06T13:58:39.509Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "reportedAwaitingReaction",
     "result": {
       "status": "available",
@@ -3119,7 +3119,7 @@
     "earningsDate": "2026-11-10",
     "expectedTiming": "post-market",
     "firstSeenAt": "2026-11-09T13:58:53.740Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "reportedAwaitingReaction",
     "result": {
       "status": "available",
@@ -3776,8 +3776,12 @@
     "earningsDate": "2026-11-24",
     "expectedTiming": "unknown",
     "firstSeenAt": "2026-11-20T13:58:53.293Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
-    "status": "awaiting"
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
+    "status": "resultsUnavailable",
+    "result": {
+      "status": "unavailable",
+      "checkedAt": "2026-12-07T13:58:53.642Z"
+    }
   },
   {
     "ticker": "ADSK",
@@ -3817,7 +3821,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 0,
     "firstSeenAt": "2026-11-24T13:58:33.559Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -3919,7 +3923,7 @@
     "earningsDate": "2026-12-01",
     "expectedTiming": "unknown",
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4022,7 +4026,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 1.07,
     "firstSeenAt": "2026-11-25T13:59:18.547Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4187,7 +4191,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 3.09,
     "firstSeenAt": "2026-12-01T13:58:34.953Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4228,8 +4232,29 @@
     "expectedTiming": "post-market",
     "expectedEps": 1.68,
     "firstSeenAt": "2026-12-02T13:58:54.548Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
-    "status": "awaiting"
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
+    "status": "reported",
+    "result": {
+      "status": "available",
+      "reportedDate": "2026-12-03",
+      "reportedTiming": "post-market",
+      "actualEps": 2.4,
+      "expectedEpsAtReport": 2.3901,
+      "epsSurprisePct": 0.4,
+      "actualRevenue": 953440000,
+      "expectedRevenueAtReport": 953766259,
+      "revenueSurprisePct": 0,
+      "reaction": {
+        "baselineDate": "2026-12-03",
+        "baselinePrice": 267.4800109863281,
+        "newDate": "2026-12-04",
+        "newPrice": 274.7300109863281,
+        "reactionPercent": 2.7,
+        "basis": "post-market"
+      },
+      "interpretation": "Mixed earnings result; market reaction provides the stronger signal.",
+      "checkedAt": "2026-12-07T13:58:53.642Z"
+    }
   },
   {
     "ticker": "AVGO",
@@ -4238,7 +4263,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 3.45,
     "firstSeenAt": "2026-12-02T13:58:54.548Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4248,7 +4273,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 5.11,
     "firstSeenAt": "2026-12-02T13:58:54.548Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4288,7 +4313,7 @@
     "earningsDate": "2026-12-08",
     "expectedTiming": "unknown",
     "firstSeenAt": "2026-12-03T13:59:22.241Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4296,9 +4321,9 @@
     "name": "Costco Wholesale Corporation",
     "earningsDate": "2026-12-10",
     "expectedTiming": "post-market",
-    "expectedEps": 4.89,
+    "expectedEps": 4.9,
     "firstSeenAt": "2026-12-03T13:59:22.241Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4308,7 +4333,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 4.88,
     "firstSeenAt": "2026-12-04T13:58:35.316Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4318,7 +4343,7 @@
     "expectedTiming": "pre-market",
     "expectedEps": 36.06,
     "firstSeenAt": "2026-12-04T13:58:35.316Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4328,7 +4353,7 @@
     "expectedTiming": "post-market",
     "expectedEps": 5.78,
     "firstSeenAt": "2026-12-04T13:58:35.316Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4338,7 +4363,7 @@
     "expectedTiming": "pre-market",
     "expectedEps": 1.16,
     "firstSeenAt": "2026-12-04T13:58:35.316Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   },
   {
@@ -4348,7 +4373,17 @@
     "expectedTiming": "pre-market",
     "expectedEps": 1.77,
     "firstSeenAt": "2026-12-04T13:58:35.316Z",
-    "lastSeenAt": "2026-12-04T13:58:35.316Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
+    "status": "awaiting"
+  },
+  {
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "earningsDate": "2026-12-14",
+    "expectedTiming": "post-market",
+    "expectedEps": 1.56,
+    "firstSeenAt": "2026-12-07T13:58:53.642Z",
+    "lastSeenAt": "2026-12-07T13:58:53.642Z",
     "status": "awaiting"
   }
 ]

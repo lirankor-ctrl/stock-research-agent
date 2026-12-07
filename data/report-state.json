@@ -1,12 +1,12 @@
 {
-  "lastSentUsTradingDate": "2026-12-04",
-  "lastSentAtIso": "2026-12-04T13:58:56.083Z",
-  "lastSentMessageId": "<c1da1004-555f-2652-7dab-52eec30b9dd2@gmail.com>",
-  "lastSentRunId": "47348991163",
+  "lastSentUsTradingDate": "2026-12-07",
+  "lastSentAtIso": "2026-12-07T13:59:08.614Z",
+  "lastSentMessageId": "<79cdf5b7-17f2-d822-8fc7-40a00d0c9d64@gmail.com>",
+  "lastSentRunId": "47836367489",
   "lastSentEvent": "workflow_dispatch",
   "lastBollingerPick": {
-    "ticker": "NET",
-    "tradingDate": "2026-12-04",
+    "ticker": "FTNT",
+    "tradingDate": "2026-12-07",
     "setupType": "breakout",
     "status": "confirmed"
   }
