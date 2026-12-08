@@ -15,9 +15,9 @@
     "recommendedAt": "2026-09-17T12:59:17.930Z",
     "targetDate": "2026-12-16T12:59:17.930Z",
     "status": "open",
-    "lastPrice": 466.61,
-    "lastObservedAt": "2026-12-07T13:58:53.642Z",
-    "returnPct": 24.214029016371633
+    "lastPrice": 455.14,
+    "lastObservedAt": "2026-12-08T13:58:37.162Z",
+    "returnPct": 21.160654864900845
   },
   {
     "symbol": "META",
@@ -35,9 +35,9 @@
     "recommendedAt": "2026-09-17T12:59:17.930Z",
     "targetDate": "2026-12-16T12:59:17.930Z",
     "status": "open",
-    "lastPrice": 625.7,
-    "lastObservedAt": "2026-12-07T13:58:53.642Z",
-    "returnPct": -7.071037115147541
+    "lastPrice": 650.6,
+    "lastObservedAt": "2026-12-08T13:58:37.162Z",
+    "returnPct": -3.372889159525319
   },
   {
     "symbol": "GOOGL",
@@ -55,9 +55,9 @@
     "recommendedAt": "2026-09-17T12:59:17.930Z",
     "targetDate": "2026-12-16T12:59:17.930Z",
     "status": "open",
-    "lastPrice": 285.39,
-    "lastObservedAt": "2026-12-07T13:58:53.642Z",
-    "returnPct": -16.764371336074902
+    "lastPrice": 287.75,
+    "lastObservedAt": "2026-12-08T13:58:37.162Z",
+    "returnPct": -16.076063814273635
   },
   {
     "symbol": "PLTR",
@@ -75,9 +75,9 @@
     "recommendedAt": "2026-09-18T12:58:34.153Z",
     "targetDate": "2026-12-17T12:58:34.153Z",
     "status": "open",
-    "lastPrice": 177.92,
-    "lastObservedAt": "2026-12-07T13:58:53.642Z",
-    "returnPct": 0.9532455742169645
+    "lastPrice": 177.56,
+    "lastObservedAt": "2026-12-08T13:58:37.162Z",
+    "returnPct": 0.7489786654561922
   },
   {
     "symbol": "CRWD",
@@ -95,9 +95,9 @@
     "recommendedAt": "2026-09-21T12:58:53.961Z",
     "targetDate": "2026-12-20T12:58:53.961Z",
     "status": "open",
-    "lastPrice": 267.31,
-    "lastObservedAt": "2026-12-07T13:58:53.642Z",
-    "returnPct": 12.480538607195454
+    "lastPrice": 245.47,
+    "lastObservedAt": "2026-12-08T13:58:37.162Z",
+    "returnPct": 3.2905533347359532
   },
   {
     "symbol": "NVDA",
@@ -115,9 +115,9 @@
     "recommendedAt": "2026-09-22T12:58:40.109Z",
     "targetDate": "2026-12-21T12:58:40.109Z",
     "status": "open",
-    "lastPrice": 138.81,
-    "lastObservedAt": "2026-12-07T13:58:53.642Z",
-    "returnPct": -38.952414460374705
+    "lastPrice": 130.87,
+    "lastObservedAt": "2026-12-08T13:58:37.162Z",
+    "returnPct": -42.44436625912569
   },
   {
     "symbol": "MSFT",
@@ -135,9 +135,9 @@
     "recommendedAt": "2026-09-28T12:58:54.389Z",
     "targetDate": "2026-12-27T12:58:54.389Z",
     "status": "open",
-    "lastPrice": 450,
-    "lastObservedAt": "2026-12-07T13:58:53.642Z",
-    "returnPct": -12.819419958540784
+    "lastPrice": 458.57,
+    "lastObservedAt": "2026-12-08T13:58:37.162Z",
+    "returnPct": -11.159114245306773
   },
   {
     "symbol": "AMZN",
@@ -155,9 +155,9 @@
     "recommendedAt": "2026-10-02T12:59:14.703Z",
     "targetDate": "2026-12-31T12:59:14.703Z",
     "status": "open",
-    "lastPrice": 254.52,
-    "lastObservedAt": "2026-12-07T13:58:53.642Z",
-    "returnPct": 2.533940297304927
+    "lastPrice": 255.26,
+    "lastObservedAt": "2026-12-08T13:58:37.162Z",
+    "returnPct": 2.832050920517263
   },
   {
     "symbol": "AAPL",

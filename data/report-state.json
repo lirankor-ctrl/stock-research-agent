@@ -1,8 +1,8 @@
 {
-  "lastSentUsTradingDate": "2026-12-07",
-  "lastSentAtIso": "2026-12-07T13:59:08.614Z",
-  "lastSentMessageId": "<79cdf5b7-17f2-d822-8fc7-40a00d0c9d64@gmail.com>",
-  "lastSentRunId": "47836367489",
+  "lastSentUsTradingDate": "2026-12-08",
+  "lastSentAtIso": "2026-12-08T13:59:49.607Z",
+  "lastSentMessageId": "<f93e3c2b-655a-88cb-20ad-b59ed8dddefa@gmail.com>",
+  "lastSentRunId": "48075929044",
   "lastSentEvent": "workflow_dispatch",
   "lastBollingerPick": {
     "ticker": "FTNT",
