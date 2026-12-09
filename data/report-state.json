@@ -1,12 +1,12 @@
 {
-  "lastSentUsTradingDate": "2026-12-08",
-  "lastSentAtIso": "2026-12-08T13:59:49.607Z",
-  "lastSentMessageId": "<f93e3c2b-655a-88cb-20ad-b59ed8dddefa@gmail.com>",
-  "lastSentRunId": "48075929044",
+  "lastSentUsTradingDate": "2026-12-09",
+  "lastSentAtIso": "2026-12-09T13:59:09.899Z",
+  "lastSentMessageId": "<e5bed03b-7063-6f36-79d2-1fd44c5f839a@gmail.com>",
+  "lastSentRunId": "48318226244",
   "lastSentEvent": "workflow_dispatch",
   "lastBollingerPick": {
-    "ticker": "FTNT",
-    "tradingDate": "2026-12-07",
+    "ticker": "IBM",
+    "tradingDate": "2026-12-09",
     "setupType": "breakout",
     "status": "confirmed"
   }
