@@ -1,13 +1,13 @@
 {
-  "lastSentUsTradingDate": "2026-12-09",
-  "lastSentAtIso": "2026-12-09T13:59:09.899Z",
-  "lastSentMessageId": "<e5bed03b-7063-6f36-79d2-1fd44c5f839a@gmail.com>",
-  "lastSentRunId": "48318226244",
+  "lastSentUsTradingDate": "2026-12-10",
+  "lastSentAtIso": "2026-12-10T13:58:36.266Z",
+  "lastSentMessageId": "<13077574-c65f-7e61-7ba0-e45219b2a8d6@gmail.com>",
+  "lastSentRunId": "48562203827",
   "lastSentEvent": "workflow_dispatch",
   "lastBollingerPick": {
-    "ticker": "IBM",
-    "tradingDate": "2026-12-09",
-    "setupType": "breakout",
+    "ticker": "CMG",
+    "tradingDate": "2026-12-10",
+    "setupType": "squeeze",
     "status": "confirmed"
   }
 }
