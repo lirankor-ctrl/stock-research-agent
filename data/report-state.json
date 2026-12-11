@@ -1,8 +1,8 @@
 {
-  "lastSentUsTradingDate": "2026-12-10",
-  "lastSentAtIso": "2026-12-10T13:58:36.266Z",
-  "lastSentMessageId": "<13077574-c65f-7e61-7ba0-e45219b2a8d6@gmail.com>",
-  "lastSentRunId": "48562203827",
+  "lastSentUsTradingDate": "2026-12-11",
+  "lastSentAtIso": "2026-12-11T14:01:37.113Z",
+  "lastSentMessageId": "<47548fa1-96bb-8de4-13a8-3d5d8ef48684@gmail.com>",
+  "lastSentRunId": "48797322763",
   "lastSentEvent": "workflow_dispatch",
   "lastBollingerPick": {
     "ticker": "CMG",
